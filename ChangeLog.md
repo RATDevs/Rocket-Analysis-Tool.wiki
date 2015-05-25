@@ -7,3 +7,6 @@ Changed hosting and help links.
 
 ### Version 0.9.1
 Using variable fuel mass flow was broken. This should work now.
+
+### Version 0.9.0
+First public release.
